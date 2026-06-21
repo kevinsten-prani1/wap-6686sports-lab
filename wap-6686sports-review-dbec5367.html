@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6686体育 · 产品说明</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f6f2ec;
+            font-family: 'Segoe UI', 'Roboto', system-ui, -apple-system, sans-serif;
+            line-height: 1.7;
+            color: #3d3a36;
+            padding: 2.5rem 1.25rem;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .container {
+            max-width: 840px;
+            width: 100%;
+            background: #fefcf9;
+            padding: 3rem 2.5rem;
+            border-radius: 28px;
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.04), 0 4px 8px rgba(0, 0, 0, 0.02);
+            transition: all 0.2s ease;
+        }
+
+        /* 文章排版 */
+        h1 {
+            font-size: 2.1rem;
+            font-weight: 500;
+            letter-spacing: -0.01em;
+            color: #2d2823;
+            margin-bottom: 0.4rem;
+            border-left: 5px solid #b8a48b;
+            padding-left: 1.25rem;
+        }
+
+        .subhead {
+            font-size: 1rem;
+            color: #7e756c;
+            margin-bottom: 2.5rem;
+            padding-left: 1.85rem;
+            font-weight: 350;
+        }
+
+        h2 {
+            font-size: 1.35rem;
+            font-weight: 500;
+            color: #3d352c;
+            margin-top: 2.8rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.3rem;
+            border-bottom: 1px solid #e8e1d8;
+        }
+
+        p {
+            margin-bottom: 1.3rem;
+            text-align: justify;
+            hyphens: auto;
+        }
+
+        /* 引用块 / 提示框 */
+        .insight-box {
+            background: #f3eee7;
+            border-left: 5px solid #b8a48b;
+            padding: 1.3rem 1.8rem;
+            margin: 2rem 0;
+            border-radius: 0 14px 14px 0;
+            font-style: normal;
+        }
+
+        .insight-box p {
+            margin-bottom: 0.5rem;
+        }
+
+        .insight-box strong {
+            font-weight: 500;
+            color: #4f463b;
+        }
+
+        .card-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.2rem;
+            margin: 2rem 0 1.5rem;
+        }
+
+        .card-highlight {
+            flex: 1 1 180px;
+            background: #f9f5ef;
+            padding: 1.3rem 1.2rem;
+            border-radius: 18px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+        }
+
+        .card-highlight h3 {
+            font-size: 1.1rem;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+            color: #4a3f34;
+        }
+
+        .card-highlight p {
+            font-size: 0.95rem;
+            margin-bottom: 0;
+            color: #5d5347;
+        }
+
+        .inline-link {
+            color: #6a5c4b;
+            text-decoration: none;
+            border-bottom: 1px solid #d1c6b8;
+            transition: border-color 0.15s, color 0.15s;
+            font-weight: 400;
+        }
+
+        .inline-link:hover {
+            color: #3d2f20;
+            border-bottom-color: #8f7b65;
+        }
+
+        .faq-item {
+            margin: 1.3rem 0;
+            padding-left: 0.3rem;
+        }
+
+        .faq-q {
+            font-weight: 500;
+            color: #4a3f34;
+            margin-bottom: 0.2rem;
+            display: flex;
+            align-items: baseline;
+            gap: 6px;
+        }
+
+        .faq-q::before {
+            content: "▸";
+            color: #b8a48b;
+            font-size: 1.2rem;
+        }
+
+        .faq-a {
+            color: #5d5347;
+            padding-left: 1.5rem;
+            font-size: 0.98rem;
+        }
+
+        .footer-note {
+            margin-top: 3.2rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #e8e1d8;
+            font-size: 0.9rem;
+            color: #887f74;
+            text-align: left;
+        }
+
+        a {
+            color: inherit;
+        }
+
+        /* 响应式 */
+        @media (max-width: 680px) {
+            body {
+                padding: 1.2rem 0.8rem;
+            }
+
+            .container {
+                padding: 2rem 1.5rem;
+            }
+
+            h1 {
+                font-size: 1.7rem;
+                padding-left: 1rem;
+            }
+
+            .subhead {
+                padding-left: 1.25rem;
+                font-size: 0.92rem;
+            }
+
+            .card-grid {
+                flex-direction: column;
+                gap: 0.9rem;
+            }
+
+            .insight-box {
+                padding: 1rem 1.2rem;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .container {
+                padding: 1.5rem 1rem;
+                border-radius: 18px;
+            }
+
+            h1 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>主题视野 · 6686体育</h1>
+        <div class="subhead">关于产品、内容方向与日常使用场景的温和说明</div>
+
+        <p>
+            「体育」一词背后，包含着规则、竞技、社群与个人突破的多重叙事。无论你关注的是赛事分析、运动科普，还是希望找到一处内容调性舒适的信息渠道，<a href="https://wap-6686sports.com" class="inline-link">6686体育</a>围绕这一主题提供了连贯的阅读与交互体验。它并非一个试图替代传统媒体的平台，而更像一个为有一定信息需求的用户准备的、主题明确的数字空间。
+        </p>
+
+        <!-- 摘要 + 亮点区块 -->
+        <div class="insight-box">
+            <p><strong>—— 产品摘要 ——</strong></p>
+            <p>面向体育资讯与轻度社区讨论，站点内容以文字信息为主，结构清晰。适合日常浏览、赛事前后查阅相关文章，以及参与特定话题的公共讨论。整体调性偏向实用，不做过度包装，信息呈现直接。</p>
+        </div>
+
+        <h2>亮点与内容特点</h2>
+        <div class="card-grid">
+            <div class="card-highlight">
+                <h3>主题聚合</h3>
+                <p>围绕体育这一核心，从赛事解读、运动科学到文化观察，内容切口多样，避免单一维度的重复。</p>
+            </div>
+            <div class="card-highlight">
+                <h3>低干扰阅读</h3>
+                <p>页面结构以文本为主，视觉干扰较少，适合静心浏览，不被冗余元素打断。</p>
+            </div>
+            <div class="card-highlight">
+                <h3>讨论氛围</h3>
+                <p>设有用户观点区域，鼓励就具体话题展开交流，但整体语气平和，不刻意制造对立。</p>
+            </div>
+        </div>
+
+        <h2>使用建议</h2>
+        <p>
+            如果你习惯在通勤或休息时阅读长一些的体育分析，或想了解某项运动背后的规则演变，<a href="https://wap-6686sports.com" class="inline-link">6686体育</a>的内容更新节奏较为固定，不会给你带来信息轰炸的压迫感。建议将网站添加到浏览器书签，作为日常信息流的补充来源。对于希望参与讨论的用户，可以先浏览近期热门话题，再选择自己熟悉的领域发表看法。
+        </p>
+        <p>
+            如果你是内容创作者或体育爱好者，也可以关注站内不定期发布的专题，从中获取选题灵感或数据参考。整体而言，它更适合那些对体育内容有一定要求、且希望保持信息筛选主动权的人。
+        </p>
+
+        <!-- 可信但克制的访问说明 -->
+        <div class="insight-box" style="border-left-color: #9d8b76;">
+            <p><strong>关于访问与信息</strong></p>
+            <p>网站运营稳定，基础功能无需注册即可使用。部分互动功能（如评论、收藏）可能需要创建账户，请根据个人需要选择。所有信息仅供参考，不构成专业建议。使用过程中如果遇到显示异常，可尝试刷新或更换浏览器。</p>
+        </div>
+
+        <h2>常见话题摘要</h2>
+        <div class="faq-item">
+            <div class="faq-q">内容更新频率如何？</div>
+            <div class="faq-a">通常每周有3–5篇新文章或整理，重点赛事期间会增加专题。</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">移动端适配体验</div>
+            <div class="faq-a">页面为响应式设计，手机、平板均可正常阅读，字体大小和间距会自适应。</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">是否开放投稿或合作？</div>
+            <div class="faq-a">目前以内部编选为主，暂未开放公开投稿，但欢迎通过站内反馈渠道提出建议。</div>
+        </div>
+
+        <div class="footer-note">
+            <p>· 本页面为产品说明式介绍，内容基于公开信息整理。· 核心方向：<a href="https://wap-6686sports.com" class="inline-link">6686体育</a> · 温和叙述，不作承诺。</p>
+        </div>
+    </div>
+</body>
+</html>
