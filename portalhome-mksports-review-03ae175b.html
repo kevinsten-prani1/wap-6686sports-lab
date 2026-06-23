@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+  <title>MK体育 — 聚焦动态竞技与信息服务</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #f7f8fa;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+      color: #1e1f24;
+      line-height: 1.65;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .page {
+      max-width: 48rem;
+      width: 100%;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+
+    /* hero 区域 — 简阔标题 */
+    .hero {
+      margin: 2rem 0 3.2rem;
+      border-bottom: 1px solid #d8dce3;
+      padding-bottom: 2.2rem;
+    }
+
+    .hero h1 {
+      font-size: 2.8rem;
+      font-weight: 550;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: #0a0b0e;
+      margin-bottom: 0.6rem;
+    }
+
+    .hero .sub {
+      font-size: 1rem;
+      color: #4f566b;
+      font-weight: 400;
+      max-width: 32rem;
+      margin-top: 0.4rem;
+      border-left: 3px solid #b2b8c7;
+      padding-left: 1rem;
+    }
+
+    /* 背景说明卡片 */
+    .context-card {
+      background-color: #ffffff;
+      border-radius: 16px;
+      padding: 1.8rem 2rem;
+      margin: 2.4rem 0 2.8rem;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.02), 0 1px 3px rgba(0, 0, 0, 0.04);
+    }
+
+    .context-card p {
+      font-size: 0.98rem;
+      color: #2c2f3a;
+    }
+
+    .context-card strong {
+      font-weight: 550;
+      color: #1d2a4a;
+    }
+
+    /* 三段自然介绍 */
+    .intro-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 2.2rem;
+      margin: 2.8rem 0 3rem;
+    }
+
+    .intro-item {
+      border-left: 2px solid #d2d7e2;
+      padding-left: 1.2rem;
+    }
+
+    .intro-item h2 {
+      font-size: 1.3rem;
+      font-weight: 530;
+      letter-spacing: -0.01em;
+      color: #1b1d26;
+      margin-bottom: 0.5rem;
+    }
+
+    .intro-item p {
+      font-size: 0.95rem;
+      color: #30333f;
+      max-width: 38rem;
+    }
+
+    .intro-item .meta {
+      display: inline-block;
+      background-color: #eef0f4;
+      border-radius: 20px;
+      padding: 0.15rem 0.8rem;
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.3px;
+      color: #3f465b;
+      margin-top: 0.3rem;
+    }
+
+    /* 特点 / 场景微摘要 */
+    .feature-note {
+      background: #ffffff;
+      padding: 1.6rem 1.8rem;
+      border-radius: 14px;
+      margin: 1.4rem 0 2.2rem;
+      border: 1px solid #e6e9ef;
+    }
+
+    .feature-note p {
+      font-size: 0.95rem;
+      color: #282b36;
+    }
+
+    .feature-note span.tag {
+      background: #f0f2f7;
+      padding: 0.2rem 0.7rem;
+      border-radius: 40px;
+      font-size: 0.7rem;
+      font-weight: 500;
+      margin-right: 0.5rem;
+      color: #2d3446;
+    }
+
+    /* FAQ 摘要 */
+    .faq-mini {
+      margin: 3rem 0 2.2rem;
+      padding-top: 1.2rem;
+      border-top: 1px solid #d7dbe3;
+    }
+
+    .faq-mini h3 {
+      font-size: 1rem;
+      font-weight: 520;
+      color: #171a24;
+      margin-bottom: 1rem;
+      letter-spacing: -0.01em;
+    }
+
+    .faq-item {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      margin-bottom: 1.1rem;
+    }
+
+    .faq-item .q {
+      font-weight: 490;
+      color: #1c1f2c;
+      font-size: 0.9rem;
+    }
+
+    .faq-item .a {
+      font-size: 0.85rem;
+      color: #434a5c;
+      margin-left: 0.6rem;
+    }
+
+    /* 页尾访问提示 — 自然嵌入链接 */
+    .visit-footer {
+      margin-top: 4rem;
+      padding-top: 1.8rem;
+      border-top: 1px solid #cdd1db;
+      font-size: 0.93rem;
+      color: #2e3241;
+    }
+
+    .visit-footer a {
+      color: #1a2b4e;
+      text-decoration: none;
+      font-weight: 490;
+      border-bottom: 1px solid #b2bcd0;
+      transition: border-color 0.15s;
+    }
+
+    .visit-footer a:hover {
+      border-bottom-color: #1a2b4e;
+    }
+
+    .foot-meta {
+      margin-top: 1.8rem;
+      font-size: 0.75rem;
+      color: #6b7284;
+    }
+
+    /* 响应式 */
+    @media (max-width: 520px) {
+      .page {
+        padding: 1.8rem 1rem 3rem;
+      }
+      .hero h1 {
+        font-size: 2rem;
+      }
+      .context-card {
+        padding: 1.4rem 1.2rem;
+      }
+      .intro-item h2 {
+        font-size: 1.1rem;
+      }
+    }
+
+    @media (min-width: 640px) {
+      .hero .sub {
+        font-size: 1.05rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <!-- 首页横幅 hero -->
+    <header class="hero">
+      <h1>MK体育 · 竞技信息台</h1>
+      <div class="sub">覆盖赛事动向、数据回溯与项目解读，为关注者提供结构化的体育资讯参照。</div>
+    </header>
+
+    <!-- 背景说明：网站用途快速识别 -->
+    <div class="context-card">
+      <p>许多用户初次接触 <strong>MK体育</strong> 时，往往想快速判断平台定位：它是一个围绕赛事动态、体育项目档案与辅助信息聚合的站点，不嵌入即时博彩或交易入口。内容编排偏向梳理与索引，适合需要快速了解体育领域基础脉络的浏览者。</p>
+    </div>
+
+    <!-- 三段自然介绍 (杂志式) -->
+    <div class="intro-grid">
+      <div class="intro-item">
+        <h2>赛事覆盖与项目分类</h2>
+        <p>从主流联赛到区域锦标赛，页面整合了赛程框架、历史交锋摘要及队伍近况摘要。分类逻辑以运动项目为轴，例如足球、篮球、网球、综合格斗等，各自拥有独立的信息聚合路径。</p>
+        <span class="meta">数据深度 · 可回溯</span>
+      </div>
+      <div class="intro-item">
+        <h2>信息组织方式</h2>
+        <p>每个项目下以卡片式结构陈列关键节点：最新赛果、排名变动、伤停/阵容变动。不依赖实时推送，而是按周期更新，适合主动查询而非被动接收。</p>
+        <span class="meta">结构化 · 低噪声</span>
+      </div>
+      <div class="intro-item">
+        <h2>适用场景参考</h2>
+        <p>赛前快速浏览对手背景、赛季中跟踪积分变化、赛后回顾技术统计——<strong>MK体育</strong> 更接近一本可翻阅的体育档案手册，而非滚动刷新面板。</p>
+        <span class="meta">场景导向 · 轻量</span>
+      </div>
+    </div>
+
+    <!-- 特点/场景微卡片 (差异化) -->
+    <div class="feature-note">
+      <p><span class="tag">特点</span> 信息密度适中，每个模块均标注数据周期；界面无弹窗干扰，专注内容层级。适合在碎片时间中获取竞技领域的结构认知。</p>
+    </div>
+
+    <!-- FAQ 摘要 (简练) -->
+    <div class="faq-mini">
+      <h3>常见切入点</h3>
+      <div class="faq-item">
+        <span class="q">—— 如何快速定位某联赛赛程？</span>
+        <span class="a">首页按项目归类，选择对应联赛标签即可展开。</span>
+      </div>
+      <div class="faq-item">
+        <span class="q">—— 数据更新频率如何？</span>
+        <span class="a">以自然日为单位，重点赛事结果通常在24小时内收录。</span>
+      </div>
+      <div class="faq-item">
+        <span class="q">—— 是否提供历史赛季对比？</span>
+        <span class="a">部分项目支持回溯近三年的排名与基础数据。</span>
+      </div>
+    </div>
+
+    <!-- 页尾访问提示：链接自然出现，无“进入/点击”等词 -->
+    <div class="visit-footer">
+      <p>如果你希望进一步浏览上述所有信息板块，可以直接访问 <a href="https://portalhome-mksports.com">MK体育</a>，站点内同样提供项目导航与版本日志。</p>
+      <div class="foot-meta">—— 内容索引 · 2025</div>
+    </div>
+  </div>
+</body>
+</html>
